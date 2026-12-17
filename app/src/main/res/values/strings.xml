@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">Stillbell</string>
+
+    <!-- Navigation -->
+    <string name="nav_timer">Timer</string>
+    <string name="nav_chimes">Chimes</string>
+    <string name="nav_streaks">Streaks</string>
+
+    <!-- Auth -->
+    <string name="auth_headline">Stillness, on your rhythm.</string>
+    <string name="auth_subtitle">A singing-bowl meditation timer, automatic Do Not Disturb, YouTube Music companion control, and random daytime awareness chimes.</string>
+    <string name="auth_sign_in_google">Sign in with Google</string>
+    <string name="auth_sync_note">Sign in to sync your daily meditation streaks, YouTube Music playlists, and chime schedule across devices.</string>
+
+    <!-- Timer -->
+    <string name="timer_title">Meditation</string>
+    <string name="timer_begin">Begin Session</string>
+    <string name="timer_pause">Pause</string>
+    <string name="timer_resume">Resume</string>
+    <string name="timer_end">End</string>
+    <string name="timer_preview_bowl">Ring Bowl</string>
+    <string name="timer_custom">Custom</string>
+    <string name="timer_minutes_left">%1$d min left</string>
+    <string name="timer_less_than_min">Less than 1 min left</string>
+    <string name="timer_paused_label">Paused</string>
+    <string name="timer_ready_label">Ready for stillness</string>
+    <string name="timer_dnd_active_badge">Do Not Disturb On</string>
+    <string name="timer_dnd_title">Auto Do Not Disturb</string>
+    <string name="timer_dnd_subtitle">Silences calls and alerts during your sit, then restores automatically</string>
+    <string name="timer_dnd_grant_action">Grant Access</string>
+    <string name="timer_dnd_dialog_title">Allow Do Not Disturb Access</string>
+    <string name="timer_dnd_dialog_body">To automatically silence notifications when your meditation starts—while keeping your YouTube Music and closing singing bowl audible—grant Stillbell Do Not Disturb access in Android settings.</string>
+    <string name="timer_dnd_open_settings">Open DND Settings</string>
+    <string name="timer_dnd_start_without">Start Without DND</string>
+    <string name="timer_keep_screen_on">Keep screen awake</string>
+    <string name="timer_auto_pause_music">Auto-pause music at end</string>
+    <string name="timer_yt_music_title">YouTube Music Companion</string>
+    <string name="timer_yt_music_subtitle">Open your downloaded playlist before or during your sit</string>
+    <string name="timer_yt_music_open">Open YouTube Music</string>
+    <string name="timer_yt_music_add">Save Link</string>
+    <string name="timer_completed_title">Session Complete</string>
+    <string name="timer_completed_subtitle">Take one unhurried breath before returning to your day.</string>
+    <string name="timer_completed_done">Done</string>
+
+    <!-- Chimes -->
+    <string name="chimes_title">Mindful Chimes</string>
+    <string name="chimes_subtitle">Random daytime singing bowl reminders to pause, breathe, and observe your thoughts.</string>
+    <string name="chimes_enable_label">Daytime Mindful Chimes</string>
+    <string name="chimes_interval_title">Random Interval Range</string>
+    <string name="chimes_window_title">Active Daytime Hours</string>
+    <string name="chimes_delivery_title">Chime Delivery</string>
+    <string name="chimes_mode_bowl">Singing Bowl</string>
+    <string name="chimes_mode_vibrate">Silent Vibration</string>
+    <string name="chimes_preview">Preview Chime</string>
+    <string name="chimes_next_window_active">Next random chime scheduled inside your daytime window</string>
+    <string name="chimes_inactive_status">Turn on to receive unscheduled mindfulness bells during the day</string>
+
+    <!-- Streaks -->
+    <string name="streaks_title">Practice &amp; Streaks</string>
+    <string name="streaks_current_label">Current Streak</string>
+    <string name="streaks_longest_label">Longest Streak</string>
+    <string name="streaks_total_minutes_label">Total Minutes</string>
+    <string name="streaks_total_sessions_label">Sessions</string>
+    <string name="streaks_recent_title">Recent Sessions</string>
+    <string name="streaks_empty_title">Your quiet rhythm begins today</string>
+    <string name="streaks_empty_subtitle">Complete your first singing-bowl session to light up your daily streak.</string>
+    <string name="streaks_appearance_title">Appearance</string>
+    <string name="streaks_account_title">Account &amp; Sync</string>
+    <string name="streaks_sign_out">Sign Out</string>
+
+    <!-- Notifications -->
+    <string name="notif_timer_channel_name">Meditation Timer</string>
+    <string name="notif_timer_channel_desc">Shows remaining meditation time while a session is running.</string>
+    <string name="notif_chime_channel_name">Mindful Daytime Chimes</string>
+    <string name="notif_chime_channel_desc">Gentle randomized singing bowl reminders to take a breath during the day.</string>
+    <string name="notif_chime_title">Pause &amp; Take a Breath</string>
+    <string name="notif_chime_body">Notice this moment—soften your shoulders and observe your thoughts openly.</string>
+</resources>

@@ -1,0 +1,154 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "User Profile and Preferences",
+      "description": "Cloud-synced Stillbell user preferences, YouTube Music links, theme, Do Not Disturb preference, and daytime chime schedule.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the owner."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Optional display name for greeting."
+        },
+        "preferredDurationMinutes": {
+          "type": "integer",
+          "description": "Last selected meditation timer duration in minutes (1-240)."
+        },
+        "themeMode": {
+          "type": "string",
+          "enum": ["DARK", "LIGHT", "SYSTEM"],
+          "description": "Preferred visual theme mode."
+        },
+        "keepScreenOn": {
+          "type": "boolean",
+          "description": "Whether to keep the screen awake during active meditation."
+        },
+        "autoDoNotDisturb": {
+          "type": "boolean",
+          "description": "Whether to automatically enable Android Do Not Disturb when the meditation timer starts."
+        },
+        "autoPauseExternalAudio": {
+          "type": "boolean",
+          "description": "Whether to automatically pause external music such as YouTube Music when the timer completes."
+        },
+        "ytMusicLinks": {
+          "type": "array",
+          "description": "Bounded list (max 10) of saved YouTube Music playlist or track links ({label, url})."
+        },
+        "chimeEnabled": {
+          "type": "boolean",
+          "description": "Whether random daytime mindfulness chimes are active."
+        },
+        "chimeMinIntervalMinutes": {
+          "type": "integer",
+          "description": "Minimum random chime interval in minutes (5-240)."
+        },
+        "chimeMaxIntervalMinutes": {
+          "type": "integer",
+          "description": "Maximum random chime interval in minutes (10-360)."
+        },
+        "chimeStartHour": {
+          "type": "integer",
+          "description": "Daytime chime window start hour in 24h format (0-22)."
+        },
+        "chimeEndHour": {
+          "type": "integer",
+          "description": "Daytime chime window end hour in 24h format (1-23)."
+        },
+        "chimeSilentVibration": {
+          "type": "boolean",
+          "description": "Whether daytime chimes use silent vibration instead of singing bowl audio."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Immutable creation timestamp written via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Last modification timestamp written via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": [
+        "userId",
+        "preferredDurationMinutes",
+        "themeMode",
+        "keepScreenOn",
+        "autoDoNotDisturb",
+        "autoPauseExternalAudio",
+        "ytMusicLinks",
+        "chimeEnabled",
+        "chimeMinIntervalMinutes",
+        "chimeMaxIntervalMinutes",
+        "chimeStartHour",
+        "chimeEndHour",
+        "chimeSilentVibration",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "MeditationSession": {
+      "title": "Meditation Session",
+      "description": "A completed meditation session used to compute daily streaks and practice history.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the owner."
+        },
+        "durationMinutes": {
+          "type": "integer",
+          "description": "Completed meditation duration in minutes (1-240)."
+        },
+        "targetMinutes": {
+          "type": "integer",
+          "description": "Originally selected target duration in minutes (1-240)."
+        },
+        "dateKey": {
+          "type": "string",
+          "description": "Local calendar date in YYYY-MM-DD format for accurate daily streak calculation."
+        },
+        "usedYouTubeMusic": {
+          "type": "boolean",
+          "description": "Whether YouTube Music companion playback was launched for this session."
+        },
+        "usedDoNotDisturb": {
+          "type": "boolean",
+          "description": "Whether Do Not Disturb mode was active during this session."
+        },
+        "completedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Immutable completion timestamp written via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": [
+        "userId",
+        "durationMinutes",
+        "targetMinutes",
+        "dateKey",
+        "usedYouTubeMusic",
+        "usedDoNotDisturb",
+        "completedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": {
+        "$ref": "#/entities/UserProfile"
+      },
+      "description": "Per-user preferences, saved YouTube Music links, DND setting, and daytime chime schedule."
+    },
+    "/users/{userId}/sessions/{sessionId}": {
+      "schema": {
+        "$ref": "#/entities/MeditationSession"
+      },
+      "description": "Per-user completed meditation sessions powering daily streaks and practice history."
+    }
+  }
+}

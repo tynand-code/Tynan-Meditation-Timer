@@ -1,0 +1,6 @@
+{
+  "name": "Stillbell",
+  "description": "A serene singing-bowl meditation timer with automatic Do Not Disturb, YouTube Music companion control, cloud-synced daily streaks, and random daytime mindfulness chimes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
